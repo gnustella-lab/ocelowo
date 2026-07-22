@@ -155,3 +155,61 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ocelowo local secrets and credentials
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python/build/test output
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Colab/Jupyter runtime state
+.config/
+.local/
+content/
+drive/
+colab_tmp/
+
+# Hugging Face/model caches and downloaded model weights
+.cache/
+huggingface/
+models/
+base_models/
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+
+# Training output, adapters, merged checkpoints, and logs
+checkpoints/
+outputs/
+runs/
+artifacts/
+adapters/
+merged_models/
+wandb/
+mlruns/
+lightning_logs/
+logs/
+*.log
+events.out.tfevents.*
+
+# Generated data is reviewed before it is promoted into data/*.jsonl
+data/generated/
+data/rejected/
+data/cache/
+data/tokenized/
+tmp_generation/
+*.parquet
+*.arrow
+
+# Graphify is a derived local index, not project source
+graphify-out/
